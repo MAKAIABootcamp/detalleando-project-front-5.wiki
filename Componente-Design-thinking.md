@@ -1,4 +1,4 @@
-# Componente Design thinking
+
 El componente de Design thinking tiene un papel muy importante en el desarrollo del proyecto Detalleando. Brinda un enfoque centrado para la resolución de problemas y el desarrollo de productos. Estos son los aspectos clave del componente Design Thinking en Detalleando:
 
 > 

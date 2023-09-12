@@ -41,7 +41,7 @@ Detalleando hace uso de las siguientes tecnologías Back-end:
 
 ***
 
-## Librerías
+## Tecnologías de desarrollo
 
 Detalleando hace uso de las siguientes librerías:
 

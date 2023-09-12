@@ -39,7 +39,11 @@ Detalleando hace uso de las siguientes tecnologías Back-end:
   <img src="https://img.shields.io/badge/-Firestore-FFA000?style=for-the-badge&logo=firebase&logoColor=black" alt="Firestore">
 </div>
 
-<br>
+***
+
+## Librerías
+
+Detalleando hace uso de las siguientes librerías:
 
 <div style="text-align:center;">
   <p>Biblioteca para construir y validar formularios en React.</p>

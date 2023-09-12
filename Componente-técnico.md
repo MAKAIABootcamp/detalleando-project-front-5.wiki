@@ -7,7 +7,7 @@ Plataforma web donde se integren tiendas que ofrecen opciones de detalles y rega
 Detalleando hace uso de las siguientes tecnologías Front-end:
 
 <div style="text-align:center;">
-  <p>Preprocesador CSS poderoso y versátil</p>
+  <p>Preprocesador CSS poderoso y versátil.</p>
   <img src="https://img.shields.io/badge/-Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass">
 </div>
 
@@ -35,14 +35,14 @@ Detalleando hace uso de las siguientes tecnologías Back-end:
 <br>
 
 <div style="text-align:center;">
-  <p>Base de datos en tiempo real y NoSQL de Firebase para aplicaciones web y móviles</p>
+  <p>Base de datos en tiempo real y NoSQL de Firebase para aplicaciones web y móviles.</p>
   <img src="https://img.shields.io/badge/-Firestore-FFA000?style=for-the-badge&logo=firebase&logoColor=black" alt="Firestore">
 </div>
 
 <br>
 
 <div style="text-align:center;">
-  <p>Biblioteca para construir y validar formularios en React</p>
+  <p>Biblioteca para construir y validar formularios en React.</p>
   <img src="https://img.shields.io/badge/-React_Hook_Form-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React Hook Form">
 </div>
 

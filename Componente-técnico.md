@@ -57,6 +57,13 @@ Detalleando hace uso de las siguientes librerías:
   <img src="https://img.shields.io/badge/-React_Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="React Redux">
 </div>
 
+<br>
+
+<div style="text-align:center;">
+  <p>Librería utilizada para crear carruseles de imágenes y otros elementos de contenidos en sitio web.</p>
+  <img src="https://img.shields.io/badge/-Swiper-764ABC?style=for-the-badge&logo=swiper&logoColor=white" alt="Swiper">
+</div>
+
 ***
 
 ## Tecnologías adicionales

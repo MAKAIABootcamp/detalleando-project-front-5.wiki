@@ -11,14 +11,6 @@ Detalleando hace uso de las siguientes tecnologías Front-end:
   <img src="https://img.shields.io/badge/-Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass">
 </div>
 
-<br>
-
-<div style="text-align:center;">
-  <p>Marco de diseño de código abierto para crear sitios web receptivos y modernos.</p>
-  <img src="https://img.shields.io/badge/-Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-</div>
-
-
 
 
 ***

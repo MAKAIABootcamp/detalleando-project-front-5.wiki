@@ -56,6 +56,7 @@ Detalleando hace uso de las siguientes librerías:
   <img src="https://img.shields.io/badge/-Swiper-764ABC?style=for-the-badge&logo=swiper&logoColor=white" alt="Swiper">
 </div>
 
+
 ***
 
 ## Tecnologías adicionales
